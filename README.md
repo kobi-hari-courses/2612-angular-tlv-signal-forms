@@ -1,8 +1,10 @@
+![Fields with Superpowers](graphics/The%20Missing%20Guide%20Strip.png)
+
 # Fields with Superpowers 🦸
 
 ### Custom Field Features with Angular Signal Forms Metadata
 
-This project is the live-coding demo from the **NG Poland** talk about **Signal Forms metadata** — how to build custom, reusable field features using metadata and a field wrapper component.
+This project is the live-coding demo from the **Angular TLV** talk about **Signal Forms metadata** — how to build custom, reusable field features using metadata and a field wrapper component.
 
 Signal Forms are **stable since Angular v22** — everything shown here is public, supported API.
 
@@ -58,6 +60,15 @@ We create a **field wrapper** — a component that receives the input control vi
   <textarea [formField]="userForm.bio"></textarea>
 </app-field-wrapper>
 ```
+
+The initial wrapper displays the label, required star, hints from `min`, `max`,
+`minLength`, and `maxLength`, and errors after the field is touched. The control
+uses a native wrapping label without HTML IDs. Copy and AI buttons are reserved
+for the later metadata features below.
+
+Hint calculation lives in `getFieldHints(state)`, a pure function that returns
+an array of hint strings. It collects the value-range and length-range hints,
+filtering out `null` when a range does not apply.
 
 The wrapper needs information — label, required flag, limitations for hints, etc. The label we pass as an input. But the rest?
 
