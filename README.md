@@ -1,3 +1,5 @@
+![Fields with Superpowers](graphics/The%20Missing%20Guide%20Strip.png)
+
 # Fields with Superpowers 🦸
 
 ### Custom Field Features with Angular Signal Forms Metadata
