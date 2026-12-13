@@ -1,8 +1,10 @@
+![Fields with Superpowers](graphics/The%20Missing%20Guide%20Strip.png)
+
 # Fields with Superpowers 🦸
 
 ### Custom Field Features with Angular Signal Forms Metadata
 
-This project is the live-coding demo from the **NG Poland** talk about **Signal Forms metadata** — how to build custom, reusable field features using metadata and a field wrapper component.
+This project is the live-coding demo from the **Angular TLV** talk about **Signal Forms metadata** — how to build custom, reusable field features using metadata and a field wrapper component.
 
 Signal Forms are **stable since Angular v22** — everything shown here is public, supported API.
 
